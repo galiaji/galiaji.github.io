@@ -1,10 +1,10 @@
 
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f6f7f5">
+  <meta name="theme-color" content="#0c1511">
   <meta name="description" content="Galih Aji Syafaat — Informatics graduate, backend and web developer. Explore projects, experience, skills, and contact information.">
   <meta property="og:title" content="Galih Aji Syafaat | Developer Portfolio">
   <meta property="og:description" content="Backend development, web applications, and database engineering.">
@@ -20,10 +20,11 @@
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#home"><span class="brand-mark">G<span>.</span></span><span>GALIH AJI SYAFAAT</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false"><span></span><span></span></button>
       <div class="nav-links" id="navLinks">
         <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact" class="nav-contact">Contact <span>↗</span></a>
       </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme"><span class="theme-toggle-icon" id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">Dark</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false"><span></span><span></span></button>
     </nav>
   </header>
 
@@ -49,8 +50,8 @@
         <div class="profile-orbit orbit-a"></div><div class="profile-orbit orbit-b"></div>
         <div class="profile-card">
           <div class="profile-image-wrap">
-            <img src="assets/profile.jpg" alt="Galih Aji Syafaat" class="profile-image" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
-            <div class="profile-placeholder">G<span>.</span></div>
+            <img class="profile-image" src="assets/profile.png" alt="Portrait of Galih Aji Syafaat">
+            <div class="profile-placeholder"><span>G<span>.</span></span></div>
           </div>
           <div class="profile-caption"><span class="status-dot"></span><div><strong>Galih Aji Syafaat</strong><small>Informatics Graduate · Developer</small></div></div>
           <div class="profile-tags"><span>Laravel</span><span>PHP</span><span>MySQL</span></div>
@@ -94,20 +95,24 @@
       <div class="section-heading"><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects that solve <span>problems.</span></h2><p class="section-subtitle">Selected academic, organizational, internship, and personal work.</p></div>
       <div class="projects-list">
         <article class="project-card">
-          <div class="project-visual visual-warehouse"><div class="mock-top"><span>UD. TPKS</span><span>WAREHOUSE SYSTEM</span></div><div class="mock-dashboard"><aside><i></i><i></i><i></i><i></i></aside><div class="mock-main"><small>WAREHOUSE OVERVIEW</small><div class="mock-stats"><i></i><i></i><i></i></div><div class="mock-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div><span class="visual-caption">WEB APPLICATION / 01</span></div>
-          <div class="project-info"><div class="project-meta"><span>FINAL PROJECT · 2026</span><span>01 — 04</span></div><h3>Warehouse Management System</h3><p>A web application for recording wood stock and managing purchase and sales transactions at UD. Tiga Putra Karya Sentosa.</p><ul><li>Stock, purchase, sales, and stock opname management</li><li>Relational database design with 27 migrations</li><li>Role-based access, PDF receipts, and reports</li><li>Database transactions and automated PHPUnit tests</li></ul><div class="project-stack"><span>Laravel 12</span><span>PHP</span><span>MySQL</span><span>ICONIX</span></div><a class="project-link" href="https://github.com/galiaji/gudang-kayu" target="_blank" rel="noreferrer">View repository ↗</a></div>
+          <div class="project-visual project-visual-image visual-warehouse"><img class="project-screenshot" src="assets/warehouse-dashboard.jpg" alt="Warehouse management system dashboard for UD. Tiga Putra Karya Sentosa" loading="lazy"><span class="visual-caption">WAREHOUSE DASHBOARD / 01</span></div>
+          <div class="project-info"><div class="project-meta"><span>FINAL PROJECT · 2026</span><span>01 — 05</span></div><h3>Warehouse Management System</h3><p>A web application for recording wood stock and managing purchase and sales transactions at UD. Tiga Putra Karya Sentosa.</p><ul><li>Stock, purchase, sales, and stock opname management</li><li>Relational database design with 27 migrations</li><li>Role-based access, PDF receipts, and reports</li><li>Database transactions and automated PHPUnit tests</li></ul><div class="project-stack"><span>Laravel 12</span><span>PHP</span><span>MySQL</span><span>ICONIX</span></div><a class="project-link" href="https://github.com/galiaji/gudang-kayu" target="_blank" rel="noreferrer">View repository ↗</a></div>
         </article>
         <article class="project-card project-reverse">
           <div class="project-visual visual-village"><div class="village-window"><div class="village-top">DESA MUNDING <span>COMMUNITY WEBSITE</span></div><div class="village-hero"><small>DISCOVER THE VILLAGE</small><b>Tourism · Local Business · Culture</b></div><div class="village-cards"><i></i><i></i><i></i></div></div><span class="visual-caption">VILLAGE PROMOTION / 02</span></div>
-          <div class="project-info"><div class="project-meta"><span>FREELANCE PROJECT · 2024</span><span>02 — 04</span></div><h3>Desa Munding Promotion Website</h3><p>A promotional website presenting the village's tourism potential, local businesses, and culture.</p><ul><li>Led project planning and team coordination</li><li>Managed requirements and delivery schedule</li><li>Designed the database and built an admin panel</li><li>Enabled non-technical administrators to manage content</li></ul><div class="project-stack"><span>Web Development</span><span>Database</span><span>Project Management</span></div></div>
+          <div class="project-info"><div class="project-meta"><span>FREELANCE PROJECT · 2024</span><span>02 — 05</span></div><h3>Desa Munding Promotion Website</h3><p>A promotional website presenting the village's tourism potential, local businesses, and culture.</p><ul><li>Led project planning and team coordination</li><li>Managed requirements and delivery schedule</li><li>Designed the database and built an admin panel</li><li>Enabled non-technical administrators to manage content</li></ul><div class="project-stack"><span>Web Development</span><span>Database</span><span>Project Management</span></div></div>
         </article>
         <article class="project-card">
           <div class="project-visual visual-wedomartani"><div class="temple-window"><div class="temple-sun"></div><div class="temple-shape"></div><div class="temple-label">WEDOMARTANI <small>VILLAGE WEBSITE</small></div></div><span class="visual-caption">INTERNSHIP / 03</span></div>
-          <div class="project-info"><div class="project-meta"><span>INTERNSHIP · 2024</span><span>03 — 04</span></div><h3>Desa Wedomartani Promotion Website</h3><p>Contributed to the development of a village promotional website for Wedomartani, Sleman, featuring the Candi Gebang area.</p><ul><li>Developed website features using Laravel</li><li>Worked with MySQL for data management</li></ul><div class="project-stack"><span>Laravel</span><span>MySQL</span><span>Web Development</span></div><p class="project-context">Sevenpion by PT Semesta Ruang Kreasi · Yogyakarta</p></div>
+          <div class="project-info"><div class="project-meta"><span>INTERNSHIP · 2024</span><span>03 — 05</span></div><h3>Desa Wedomartani Promotion Website</h3><p>Contributed to the development of a village promotional website for Wedomartani, Sleman, featuring the Candi Gebang area.</p><ul><li>Developed website features using Laravel</li><li>Worked with MySQL for data management</li></ul><div class="project-stack"><span>Laravel</span><span>MySQL</span><span>Web Development</span></div><p class="project-context">Sevenpion by PT Semesta Ruang Kreasi · Yogyakarta</p></div>
         </article>
         <article class="project-card project-reverse">
           <div class="project-visual visual-village-service"><div class="service-window"><div class="service-head">DESA TEGALONTAR <small>ONLINE SERVICES</small></div><div class="service-body"><div class="service-icon">▤</div><b>Surat-Menyurat</b><span>Permohonan layanan administrasi desa</span><div class="service-button">AJUKAN SURAT</div></div></div><span class="visual-caption">COMMUNITY SERVICE / 04</span></div>
-          <div class="project-info"><div class="project-meta"><span>KKN PROJECT · 2024</span><span>04 — 04</span></div><h3>Village Correspondence Service Website</h3><p>A village service website built to simplify administrative requests and correspondence services for residents of Desa Tegalontar, Sragi, Pekalongan.</p><ul><li>Developed an online channel for correspondence requests</li><li>Focused on improving access to village administration services</li></ul><div class="project-stack"><span>Web Development</span><span>Village Information System</span></div></div>
+          <div class="project-info"><div class="project-meta"><span>KKN PROJECT · 2024</span><span>04 — 05</span></div><h3>Village Correspondence Service Website</h3><p>A village service website built to simplify administrative requests and correspondence services for residents of Desa Tegalontar, Sragi, Pekalongan.</p><ul><li>Developed an online channel for correspondence requests</li><li>Focused on improving access to village administration services</li></ul><div class="project-stack"><span>Web Development</span><span>Village Information System</span></div></div>
+        </article>
+        <article class="project-card project-reverse">
+          <div class="project-visual project-visual-image"><img class="project-screenshot" src="assets/toserba-pos.jpg" alt="Kasir POS interface for Toserba Lokal showing product search, barcode scanning, and a shopping cart" loading="lazy"><span class="visual-caption">TOSERBA LOKAL / KASIR POS</span></div>
+          <div class="project-info"><div class="project-meta"><span>POINT OF SALE · UI</span><span>05 — 05</span></div><h3>Toserba Lokal — Point of Sale</h3><p>A cashier interface for scanning products, browsing inventory, and managing a sales basket.</p><ul><li>Barcode scanning and product search</li><li>Cart, customer, and payment flow</li></ul></div>
         </article>
       </div>
     </section>

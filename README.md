@@ -2,6 +2,8 @@
 
 A responsive, static portfolio website built with HTML, CSS, and vanilla JavaScript.
 
+The site opens in dark mode by default. Use the header control to switch themes; your choice is saved in the browser.
+
 ## Run locally
 
 Open `index.html` in a browser, or serve the project root with any static web server.
@@ -12,5 +14,7 @@ Open `index.html` in a browser, or serve the project root with any static web se
 - `style.css` — layout, visual design, and responsive styles
 - `script.js` — mobile navigation and current-year footer
 - `portfolio-preview.html` — redirects to the primary page
+- `assets/profile.png` — profile portrait
+- `assets/warehouse-dashboard.jpg` and `assets/toserba-pos.jpg` — project screenshots
 
-The profile image and CV links are optional assets. Add them under `assets/` before linking to them.
+Replace the images in `assets/` to update the portrait and project gallery.
