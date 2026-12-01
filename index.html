@@ -15,7 +15,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
@@ -28,7 +27,7 @@
     </nav>
   </header>
 
-  <main id="main-content">
+  <main>
     <section class="hero container" id="home">
       <div class="hero-copy">
         <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES <span class="eyebrow-line"></span></div>
@@ -50,7 +49,7 @@
         <div class="profile-orbit orbit-a"></div><div class="profile-orbit orbit-b"></div>
         <div class="profile-card">
           <div class="profile-image-wrap">
-            <img class="profile-image" src="assets/profile.png" alt="Portrait of Galih Aji Syafaat">
+            <img class="profile-image zoomable-image" src="assets/profile.png" alt="Portrait of Galih Aji Syafaat">
             <div class="profile-placeholder"><span>G<span>.</span></span></div>
           </div>
           <div class="profile-caption"><span class="status-dot"></span><div><strong>Galih Aji Syafaat</strong><small>Informatics Graduate · Developer</small></div></div>
@@ -95,7 +94,7 @@
       <div class="section-heading"><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects that solve <span>problems.</span></h2><p class="section-subtitle">Selected academic, organizational, internship, and personal work.</p></div>
       <div class="projects-list">
         <article class="project-card">
-          <div class="project-visual project-visual-image visual-warehouse"><img class="project-screenshot" src="assets/warehouse-dashboard.jpg" alt="Warehouse management system dashboard for UD. Tiga Putra Karya Sentosa" loading="lazy"><span class="visual-caption">WAREHOUSE DASHBOARD / 01</span></div>
+          <div class="project-visual project-visual-image visual-warehouse"><img class="project-screenshot zoomable-image" src="assets/warehouse-dashboard.jpg" alt="Warehouse management system dashboard for UD. Tiga Putra Karya Sentosa" loading="lazy"><span class="visual-caption">WAREHOUSE DASHBOARD / 01</span></div>
           <div class="project-info"><div class="project-meta"><span>FINAL PROJECT · 2026</span><span>01 — 05</span></div><h3>Warehouse Management System</h3><p>A web application for recording wood stock and managing purchase and sales transactions at UD. Tiga Putra Karya Sentosa.</p><ul><li>Stock, purchase, sales, and stock opname management</li><li>Relational database design with 27 migrations</li><li>Role-based access, PDF receipts, and reports</li><li>Database transactions and automated PHPUnit tests</li></ul><div class="project-stack"><span>Laravel 12</span><span>PHP</span><span>MySQL</span><span>ICONIX</span></div><a class="project-link" href="https://github.com/galiaji/gudang-kayu" target="_blank" rel="noreferrer">View repository ↗</a></div>
         </article>
         <article class="project-card project-reverse">
@@ -111,7 +110,7 @@
           <div class="project-info"><div class="project-meta"><span>KKN PROJECT · 2024</span><span>04 — 05</span></div><h3>Village Correspondence Service Website</h3><p>A village service website built to simplify administrative requests and correspondence services for residents of Desa Tegalontar, Sragi, Pekalongan.</p><ul><li>Developed an online channel for correspondence requests</li><li>Focused on improving access to village administration services</li></ul><div class="project-stack"><span>Web Development</span><span>Village Information System</span></div></div>
         </article>
         <article class="project-card project-reverse">
-          <div class="project-visual project-visual-image"><img class="project-screenshot" src="assets/toserba-pos.jpg" alt="Kasir POS interface for Toserba Lokal showing product search, barcode scanning, and a shopping cart" loading="lazy"><span class="visual-caption">TOSERBA LOKAL / KASIR POS</span></div>
+          <div class="project-visual project-visual-image"><img class="project-screenshot zoomable-image" src="assets/toserba-pos.jpg" alt="Kasir POS interface for Toserba Lokal showing product search, barcode scanning, and a shopping cart" loading="lazy"><span class="visual-caption">TOSERBA LOKAL / KASIR POS</span></div>
           <div class="project-info"><div class="project-meta"><span>POINT OF SALE · UI</span><span>05 — 05</span></div><h3>Toserba Lokal — Point of Sale</h3><p>A cashier interface for scanning products, browsing inventory, and managing a sales basket.</p><ul><li>Barcode scanning and product search</li><li>Cart, customer, and payment flow</li></ul></div>
         </article>
       </div>
@@ -159,6 +158,10 @@
     <section class="contact-section" id="contact"><div class="container contact-inner"><p class="section-kicker">08 / GET IN TOUCH</p><h2>Let's build something<br><span>meaningful.</span></h2><p>I'm open to opportunities, collaboration, and conversations about web development, backend engineering, and coding education.</p><a class="button button-primary" href="mailto:syafaatg76@gmail.com">Let's talk <span>↗</span></a><div class="contact-links"><a href="mailto:syafaatg76@gmail.com">syafaatg76@gmail.com</a><a href="https://github.com/galiaji" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/galihaji12" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></section>
   </main>
   <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">G<span>.</span></span><span>GALIH AJI SYAFAAT</span></a><p>Designed & built with care. © <span id="year"></span> Galih Aji Syafaat.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div></footer>
+  <dialog class="image-lightbox" id="imageLightbox" aria-label="Full-size image preview">
+    <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+    <img alt="">
+  </dialog>
   <script src="script.js"></script>
 </body>
 </html>

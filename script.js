@@ -6,6 +6,7 @@ const themeLabel = document.getElementById('themeLabel');
 const themeColor = document.querySelector('meta[name="theme-color"]');
 const profileImage = document.querySelector('.profile-image');
 const profilePlaceholder = document.querySelector('.profile-placeholder');
+const imageLightbox = document.getElementById('imageLightbox');
 
 if (themeToggle) {
   const savedTheme = localStorage.getItem('portfolio-theme');
@@ -37,6 +38,58 @@ if (themeToggle) {
     setTheme(nextTheme);
     localStorage.setItem('portfolio-theme', nextTheme);
   });
+}
+
+if (imageLightbox) {
+  const lightboxImage = imageLightbox.querySelector('img');
+  const closeButton = imageLightbox.querySelector('.lightbox-close');
+
+  if (lightboxImage && closeButton) {
+    let returnFocusTo = null;
+
+    const closeLightbox = () => {
+      if (imageLightbox.open) {
+        imageLightbox.close();
+      }
+      returnFocusTo?.focus();
+      returnFocusTo = null;
+    };
+
+    document.querySelectorAll('.zoomable-image').forEach((image) => {
+      image.tabIndex = 0;
+      image.setAttribute('role', 'button');
+      image.setAttribute('aria-label', `View full-size image: ${image.alt}`);
+
+      const openLightbox = () => {
+        lightboxImage.src = image.currentSrc;
+        lightboxImage.alt = image.alt;
+        returnFocusTo = image;
+        imageLightbox.showModal();
+      };
+
+      image.addEventListener('click', openLightbox);
+      image.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openLightbox();
+        }
+      });
+    });
+
+    closeButton.addEventListener('click', closeLightbox);
+    imageLightbox.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        closeLightbox();
+      }
+    });
+    imageLightbox.addEventListener('cancel', closeLightbox);
+    imageLightbox.addEventListener('click', (event) => {
+      if (event.target === imageLightbox) {
+        closeLightbox();
+      }
+    });
+  }
 }
 
 if (profileImage && profilePlaceholder) {

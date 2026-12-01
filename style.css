@@ -78,7 +78,8 @@ a {
 }
 
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+.zoomable-image:focus-visible {
   outline: 3px solid var(--focus-ring);
   outline-offset: 4px;
 }
@@ -86,23 +87,6 @@ button:focus-visible {
 .container {
   width: min(1120px, calc(100% - 48px));
   margin-inline: auto;
-}
-
-.skip-link {
-  position: fixed;
-  z-index: 100;
-  top: 12px;
-  left: 12px;
-  padding: 10px 15px;
-  transform: translateY(-160%);
-  border-radius: 6px;
-  background: var(--surface-deep);
-  color: #fff;
-  font-size: 13px;
-}
-
-.skip-link:focus {
-  transform: translateY(0);
 }
 
 .ambient {
@@ -779,6 +763,59 @@ button:focus-visible {
   height: 100%;
   object-fit: contain;
   object-position: center;
+}
+
+.zoomable-image {
+  cursor: zoom-in;
+}
+
+.image-lightbox {
+  position: relative;
+  width: fit-content;
+  max-width: 95vw;
+  max-height: 95vh;
+  margin: auto;
+  padding: 48px 14px 14px;
+  overflow: visible;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+}
+
+.image-lightbox::backdrop {
+  background: rgba(3, 8, 6, 0.86);
+  backdrop-filter: blur(4px);
+}
+
+.image-lightbox img {
+  display: block;
+  max-width: min(92vw, 1600px);
+  max-height: calc(92vh - 62px);
+  border-radius: 4px;
+  object-fit: contain;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface-subtle);
+  color: var(--text);
+  font: 24px/1 var(--font);
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .project-visual-image .visual-caption {

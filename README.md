@@ -3,6 +3,7 @@
 A responsive, static portfolio website built with HTML, CSS, and vanilla JavaScript.
 
 The site opens in dark mode by default. Use the header control to switch themes; your choice is saved in the browser.
+Click the portrait or project screenshots to inspect them at their original resolution.
 
 ## Run locally
 
