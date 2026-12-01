@@ -24,7 +24,7 @@ if (themeToggle) {
       themeLabel.textContent = isDark ? 'Light' : 'Dark';
     }
     if (themeColor) {
-      themeColor.content = isDark ? '#0c1511' : '#f6f7f5';
+      themeColor.content = isDark ? '#0a182d' : '#f5f7fc';
     }
   };
 
