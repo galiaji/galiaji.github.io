@@ -1206,17 +1206,33 @@ button:focus-visible,
 
 .education-card {
   display: grid;
-  grid-template-columns: 180px 1fr;
-  gap: 25px;
+  grid-template-columns: 100px minmax(0, 1fr);
+  align-items: start;
+  gap: 28px;
   padding: 30px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+
+.education-identity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 11px;
+  padding-top: 6px;
 }
 
 .education-year {
   color: var(--accent);
-  font: 11px var(--mono);
+  font: 11px/20.4px var(--mono);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.education-details {
+  min-width: 0;
 }
 
 .education-card h3 {
@@ -1231,14 +1247,30 @@ button:focus-visible,
 }
 
 .education-gpa {
-  display: inline-block;
-  margin-top: 9px;
+  display: inline-flex;
+  margin-top: 12px;
+  padding: 4px 9px;
+  border-radius: 4px;
+  background: var(--accent-soft);
   color: var(--accent);
   font: 11px var(--mono);
 }
 
+.education-logo {
+  width: 80px;
+  height: 94px;
+  flex: 0 0 auto;
+}
+
+.education-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 .education-card .thesis {
-  margin-top: 15px;
+  margin-top: 12px;
   font-size: 12px;
 }
 
@@ -1671,7 +1703,17 @@ button:focus-visible,
 
   .education-card {
     grid-template-columns: 1fr;
-    gap: 10px;
+    gap: 12px;
+    padding: 22px;
+  }
+
+  .education-identity {
+    align-items: flex-start;
+    padding-top: 0;
+  }
+
+  .education-year {
+    text-align: left;
   }
 
   .credential-grid {

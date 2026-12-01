@@ -17,6 +17,7 @@ Open `index.html` in a browser, or serve the project root with any static web se
 - `script.js` — language and theme controls, age calculation, mobile navigation, image preview, scroll reveal, and current-year footer
 - `portfolio-preview.html` — redirects to the primary page
 - `assets/profile.png` — profile portrait
+- `assets/undip-logo.png` — Universitas Diponegoro logo
 - `assets/warehouse-dashboard.jpg` and `assets/toserba-pos.jpg` — project screenshots
 
 Replace the images in `assets/` to update the portrait and project gallery.
