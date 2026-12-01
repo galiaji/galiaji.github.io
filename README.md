@@ -1,23 +1,25 @@
-# Galih Aji Syafaat — Portfolio
+# Portofolio Galih Aji Syafaat
 
-A responsive, static portfolio website built with HTML, CSS, and vanilla JavaScript.
+Situs portofolio statis dan responsif yang dibuat menggunakan HTML, CSS, dan JavaScript murni.
 
-The site opens in dark mode by default, using navy and blue tones drawn from the profile portrait. Use the header controls to switch themes and between English and Indonesian; both choices are saved in the browser. The About section calculates age from an April 2002 birth month and refreshes it daily while the page is open.
-Click the portrait or project screenshots to inspect them at their original resolution.
-Sections and project cards fade in as they enter the viewport and fade out as they leave; animations respect the reduced-motion preference.
+Situs dibuka dalam tema gelap dengan nuansa biru tua dan biru yang terinspirasi dari foto profil. Gunakan kontrol di bagian atas untuk mengganti tema dan bahasa (Inggris atau Indonesia); pilihan tersebut disimpan di peramban. Bagian Tentang menghitung usia berdasarkan bulan kelahiran April 2002 dan memperbaruinya setiap hari selama halaman terbuka.
 
-## Run locally
+Klik foto profil atau tangkapan layar proyek untuk melihatnya dalam resolusi aslinya.
 
-Open `index.html` in a browser, or serve the project root with any static web server.
+Bagian halaman dan kartu proyek muncul saat terlihat di layar dan menghilang saat keluar dari layar. Animasi mengikuti preferensi pengurangan gerak pada perangkat.
 
-## Project files
+## Menjalankan secara lokal
 
-- `index.html` — primary portfolio page and GitHub Pages entry point
-- `style.css` — layout, visual design, and responsive styles
-- `script.js` — language and theme controls, age calculation, mobile navigation, image preview, scroll reveal, and current-year footer
-- `portfolio-preview.html` — redirects to the primary page
-- `assets/profile.png` — profile portrait
-- `assets/undip-logo.png` — Universitas Diponegoro logo
-- `assets/warehouse-dashboard.jpg` and `assets/toserba-pos.jpg` — project screenshots
+Buka `index.html` di peramban, atau jalankan folder utama proyek menggunakan server web statis.
 
-Replace the images in `assets/` to update the portrait and project gallery.
+## Berkas proyek
+
+- `index.html` — halaman utama portofolio dan halaman awal GitHub Pages
+- `style.css` — tata letak, desain visual, dan gaya responsif
+- `script.js` — kontrol bahasa dan tema, kalkulasi usia, navigasi seluler, pratinjau gambar, animasi saat menggulir, dan tahun pada footer
+- `portfolio-preview.html` — mengarahkan pengunjung ke halaman utama
+- `assets/profile.png` — foto profil
+- `assets/undip-logo.png` — logo Universitas Diponegoro
+- `assets/warehouse-dashboard.jpg` dan `assets/toserba-pos.jpg` — tangkapan layar proyek
+
+Ganti gambar di folder `assets/` untuk memperbarui foto profil dan galeri proyek.
