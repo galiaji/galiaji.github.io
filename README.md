@@ -4,6 +4,7 @@ A responsive, static portfolio website built with HTML, CSS, and vanilla JavaScr
 
 The site opens in dark mode by default, using navy and blue tones drawn from the profile portrait. Use the header control to switch themes; your choice is saved in the browser.
 Click the portrait or project screenshots to inspect them at their original resolution.
+Sections and project cards fade in as they enter the viewport and fade out as they leave; animations respect the reduced-motion preference.
 
 ## Run locally
 

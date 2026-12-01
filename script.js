@@ -133,3 +133,26 @@ const year = document.getElementById('year');
 if (year) {
   year.textContent = new Date().getFullYear();
 }
+
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const revealElements = document.querySelectorAll(
+    '.section-heading, .about-main, .fact-card, .skill-card, .soft-skills, .project-card, .timeline-item, .education-card, .credential-card, .language-note, .github-panel, .contact-inner'
+  );
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+      } else {
+        entry.target.classList.remove('is-visible');
+      }
+    });
+  }, {
+    threshold: 0.12,
+    rootMargin: '0px 0px -40px 0px'
+  });
+
+  revealElements.forEach((element) => {
+    element.classList.add('scroll-reveal');
+    revealObserver.observe(element);
+  });
+}

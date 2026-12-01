@@ -78,6 +78,11 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+p,
+li {
+  text-align: justify;
+}
+
 a {
   color: inherit;
   text-decoration: none;
@@ -1351,6 +1356,10 @@ button:focus-visible,
   text-align: center;
 }
 
+.contact-inner > .section-kicker {
+  text-align: center;
+}
+
 .contact-inner .section-kicker {
   color: #b7d0fb;
 }
@@ -1711,6 +1720,54 @@ button:focus-visible,
 
   .github-profile .text-link {
     font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 560ms ease, transform 560ms cubic-bezier(0.2, 0.65, 0.25, 1);
+  }
+
+  .scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .skills-grid > .scroll-reveal:nth-child(2),
+  .projects-list > .scroll-reveal:nth-child(2),
+  .timeline > .scroll-reveal:nth-child(2),
+  .credential-grid > .scroll-reveal:nth-child(2) {
+    transition-delay: 70ms;
+  }
+
+  .skills-grid > .scroll-reveal:nth-child(3),
+  .projects-list > .scroll-reveal:nth-child(3),
+  .timeline > .scroll-reveal:nth-child(3) {
+    transition-delay: 140ms;
+  }
+
+  .skills-grid > .scroll-reveal:nth-child(4),
+  .projects-list > .scroll-reveal:nth-child(4) {
+    transition-delay: 210ms;
+  }
+
+  .projects-list > .scroll-reveal:nth-child(5) {
+    transition-delay: 280ms;
+  }
+
+  .skill-card.scroll-reveal.is-visible:hover,
+  .credential-card.scroll-reveal.is-visible:hover {
+    transform: translateY(-3px);
+    transition-delay: 0ms;
+    transition-duration: 180ms;
+  }
+
+  .project-card.scroll-reveal.is-visible:hover {
+    transform: translateY(-2px);
+    transition-delay: 0ms;
+    transition-duration: 180ms;
   }
 }
 
