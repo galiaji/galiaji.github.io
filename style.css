@@ -201,7 +201,8 @@ button:focus-visible,
   cursor: pointer;
 }
 
-.theme-toggle {
+.theme-toggle,
+.language-toggle {
   display: inline-flex;
   min-width: 92px;
   align-items: center;
@@ -217,32 +218,14 @@ button:focus-visible,
   transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
 }
 
-.theme-toggle:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
-.language-toggle {
-  display: inline-flex;
-  min-width: 52px;
-  align-items: center;
-  justify-content: center;
-  padding: 9px 12px;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  background: var(--surface);
-  color: var(--text);
-  font: 600 11px var(--font);
-  cursor: pointer;
-  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
-}
-
+.theme-toggle:hover,
 .language-toggle:hover {
   border-color: var(--accent);
   color: var(--accent);
 }
 
-.theme-toggle-icon {
+.theme-toggle-icon,
+.language-toggle-icon {
   color: var(--accent);
   font-size: 15px;
   line-height: 1;
@@ -1745,7 +1728,12 @@ button:focus-visible,
 
   .language-toggle {
     min-width: 42px;
+    gap: 0;
     padding: 7px 8px;
+  }
+
+  .language-toggle-icon {
+    display: none;
   }
 
   .hero h1 {

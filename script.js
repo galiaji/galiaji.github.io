@@ -21,7 +21,7 @@ const indonesianTranslations = {
   'nav.experience': 'Pengalaman',
   'nav.education': 'Pendidikan',
   'nav.contact': '<span>Kontak</span> <span>↗</span>',
-  'hero.status': 'TERBUKA UNTUK PELUANG',
+  'hero.status': 'TERBUKA UNTUK PELUANG KERJA',
   'hero.greeting': 'Halo, saya',
   'hero.description': 'Lulusan Informatika yang senang membangun aplikasi web praktis, merancang basis data yang andal, dan mengubah kebutuhan nyata menjadi solusi perangkat lunak yang mudah dipelihara.',
   'hero.explore': '<span>Jelajahi karya saya</span> <span>↗</span>',
