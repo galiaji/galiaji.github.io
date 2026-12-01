@@ -222,6 +222,26 @@ button:focus-visible,
   color: var(--accent);
 }
 
+.language-toggle {
+  display: inline-flex;
+  min-width: 52px;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--text);
+  font: 600 11px var(--font);
+  cursor: pointer;
+  transition: border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+
+.language-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .theme-toggle-icon {
   color: var(--accent);
   font-size: 15px;
@@ -241,8 +261,12 @@ button:focus-visible,
   order: 2;
 }
 
-.menu-toggle {
+.language-toggle {
   order: 3;
+}
+
+.menu-toggle {
+  order: 4;
 }
 
 .hero {
@@ -1439,6 +1463,10 @@ button:focus-visible,
     margin-left: auto;
   }
 
+  .language-toggle {
+    margin-left: 0;
+  }
+
   .nav-links {
     position: absolute;
     top: 76px;
@@ -1694,6 +1722,32 @@ button:focus-visible,
 }
 
 @media (max-width: 390px) {
+  .nav {
+    gap: 4px;
+  }
+
+  .brand {
+    gap: 5px;
+    font-size: 7px;
+    letter-spacing: 0.8px;
+  }
+
+  .brand-mark {
+    font-size: 21px;
+  }
+
+  .theme-toggle {
+    min-width: 70px;
+    gap: 5px;
+    padding: 7px 8px;
+    font-size: 10px;
+  }
+
+  .language-toggle {
+    min-width: 42px;
+    padding: 7px 8px;
+  }
+
   .hero h1 {
     font-size: 53px;
   }
