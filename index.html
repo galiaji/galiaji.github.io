@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0a182d">
-  <meta name="description" content="Galih Aji Syafaat — Informatics graduate, backend and web developer. Explore projects, experience, skills, and contact information.">
+  <meta name="description" content="Galih Aji Syafaat — Informatics graduate focused on backend and full-stack development, QA, and software testing. Explore projects, experience, skills, and contact information.">
   <meta property="og:title" content="Galih Aji Syafaat | Developer Portfolio">
-  <meta property="og:description" content="Backend development, web applications, and database engineering.">
+  <meta property="og:description" content="Backend and full-stack development, quality assurance, software testing, and database engineering.">
   <title>Galih Aji Syafaat | Developer Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,6 +15,9 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <svg class="page-flow-line" aria-hidden="true" focusable="false" preserveAspectRatio="none">
+    <path></path>
+  </svg>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
     <nav class="nav container" id="mainNavigation" aria-label="Main navigation">
@@ -23,7 +26,7 @@
         <a href="#about" data-i18n="nav.about">About</a><a href="#skills" data-i18n="nav.skills">Skills</a><a href="#projects" data-i18n="nav.projects">Projects</a><a href="#experience" data-i18n="nav.experience">Experience</a><a href="#education" data-i18n="nav.education">Education</a><a href="#contact" class="nav-contact" data-i18n="nav.contact">Contact <span>↗</span></a>
       </div>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme"><span class="theme-toggle-icon" id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">Dark</span></button>
-      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language to Indonesian" title="Switch language to Indonesian"><span class="language-toggle-icon" aria-hidden="true">文</span><span id="languageLabel">ID</span></button>
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language to Indonesian" title="Switch language to Indonesian"><span class="language-toggle-icon" aria-hidden="true">↔</span><span id="languageLabel">ID</span></button>
       <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-controls="navLinks" aria-expanded="false"><span></span><span></span></button>
     </nav>
   </header>
@@ -34,11 +37,12 @@
         <div class="eyebrow"><span class="status-dot"></span> <span data-i18n="hero.status">OPEN TO WORK OPPORTUNITIES</span> <span class="eyebrow-line"></span></div>
         <p class="hero-intro" data-i18n="hero.greeting">Hello, I'm</p>
         <h1>Galih Aji<br><span>Syafaat.</span></h1>
-        <h2>Junior Backend Developer <b>·</b> Web Developer</h2>
+        <h2 data-i18n="hero.roles">Junior Backend Developer <b>·</b> Full-Stack Developer <b>·</b> QA & Software Testing</h2>
         <p class="hero-description" data-i18n="hero.description">Informatics graduate who enjoys building practical web applications, designing reliable databases, and turning real-world needs into maintainable software solutions.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects" data-i18n="hero.explore">Explore my work <span>↗</span></a>
           <a class="button button-ghost" href="mailto:syafaatg76@gmail.com" data-i18n="hero.contact">Contact me <span>↗</span></a>
+          <a class="button button-ghost" href="assets/CV_Galih_Aji_Syafaat.pdf" download data-i18n="hero.cv">Download CV <span>↓</span></a>
         </div>
         <div class="hero-socials">
           <a href="https://github.com/galiaji" target="_blank" rel="noreferrer">GitHub ↗</a><span class="social-separator">/</span>
@@ -84,10 +88,10 @@
       <div class="container">
         <div class="section-heading"><p class="section-kicker" data-i18n="skills.kicker">02 / TOOLKIT</p><h2 data-i18n="skills.title">Technical <span>skills.</span></h2><p class="section-subtitle" data-i18n="skills.subtitle">Technologies and capabilities developed through academic, organizational, and project experience.</p></div>
         <div class="skills-grid">
-          <article class="skill-card"><div class="skill-icon">01</div><h3 data-i18n="skills.programming">Programming</h3><div class="skill-tags"><span>PHP</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>SQL</span><span data-i18n="skills.python">Python (Basic)</span><span data-i18n="skills.scratch">Scratch (Basic)</span></div></article>
-          <article class="skill-card"><div class="skill-icon">02</div><h3 data-i18n="skills.frameworks">Frameworks & Web</h3><div class="skill-tags"><span>Laravel</span><span>Bootstrap</span><span>Tailwind CSS</span><span>Filament</span></div></article>
-          <article class="skill-card"><div class="skill-icon">03</div><h3 data-i18n="skills.database">Database</h3><div class="skill-tags"><span>MySQL</span><span data-i18n="skills.databaseDesign">Relational Database Design</span><span>PL/SQL</span></div></article>
-          <article class="skill-card"><div class="skill-icon">04</div><h3 data-i18n="skills.tools">Tools & Workflow</h3><div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Composer</span><span>NPM</span></div></article>
+          <article class="skill-card"><div class="skill-icon">01</div><h3 data-i18n="skills.programming">Programming</h3><div class="skill-tags"><a href="#warehouse-project">PHP</a><span>JavaScript</span><span>HTML</span><span>CSS</span><a href="#warehouse-project">SQL</a><span data-i18n="skills.python">Python (Basic)</span><span data-i18n="skills.scratch">Scratch (Basic)</span></div></article>
+          <article class="skill-card"><div class="skill-icon">02</div><h3 data-i18n="skills.frameworks">Frameworks & Web</h3><div class="skill-tags"><a href="#warehouse-project">Laravel</a><span>Bootstrap</span><span>Tailwind CSS</span><span>Filament</span></div></article>
+          <article class="skill-card"><div class="skill-icon">03</div><h3 data-i18n="skills.database">Database</h3><div class="skill-tags"><a href="#warehouse-project">MySQL</a><a href="#warehouse-project" data-i18n="skills.databaseDesign">Relational Database Design</a><span>PL/SQL</span></div></article>
+          <article class="skill-card"><div class="skill-icon">04</div><h3 data-i18n="skills.tools">Tools & Workflow</h3><div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Composer</span><span>NPM</span><a href="#warehouse-project">PHPUnit</a></div></article>
         </div>
         <div class="soft-skills"><span data-i18n="skills.strengths">CORE STRENGTHS</span><p data-i18n="skills.strengthList">Programming logic · Algorithms · Debugging · Testing · Communication · Project management · Teamwork · Time management</p></div>
       </div>
@@ -96,9 +100,9 @@
     <section class="section container" id="projects">
       <div class="section-heading"><p class="section-kicker" data-i18n="projects.kicker">03 / SELECTED WORK</p><h2 data-i18n="projects.title">Projects that solve <span>problems.</span></h2><p class="section-subtitle" data-i18n="projects.subtitle">Selected academic, organizational, internship, and personal work.</p></div>
       <div class="projects-list">
-        <article class="project-card">
+        <article class="project-card" id="warehouse-project">
           <div class="project-visual project-visual-image visual-warehouse"><img class="project-screenshot zoomable-image" src="assets/warehouse-dashboard.jpg" alt="Warehouse management system dashboard for UD. Tiga Putra Karya Sentosa" data-i18n-alt="alt.warehouse" loading="lazy"><span class="visual-caption" data-i18n="projects.warehouseCaption">WAREHOUSE DASHBOARD / 01</span></div>
-          <div class="project-info"><div class="project-meta"><span data-i18n="projects.finalProject">FINAL PROJECT · 2026</span><span>01 — 05</span></div><h3 data-i18n="projects.warehouseTitle">Warehouse Management System</h3><p data-i18n="projects.warehouseDescription">A web application for recording wood stock and managing purchase and sales transactions at UD. Tiga Putra Karya Sentosa.</p><ul><li data-i18n="projects.warehouseFeature1">Stock, purchase, sales, and stock opname management</li><li data-i18n="projects.warehouseFeature2">Relational database design with 27 migrations</li><li data-i18n="projects.warehouseFeature3">Role-based access, PDF receipts, and reports</li><li data-i18n="projects.warehouseFeature4">Database transactions and automated PHPUnit tests</li></ul><div class="project-stack"><span>Laravel 12</span><span>PHP</span><span>MySQL</span><span>ICONIX</span></div><a class="project-link" href="https://github.com/galiaji/gudang-kayu" target="_blank" rel="noreferrer" data-i18n="projects.repository">View repository ↗</a></div>
+          <div class="project-info"><div class="project-meta"><span data-i18n="projects.finalProject">FINAL PROJECT · 2026</span><span>01 — 05</span></div><h3 data-i18n="projects.warehouseTitle">Warehouse Management System</h3><p data-i18n="projects.warehouseDescription">A web application for recording wood stock and managing purchase and sales transactions at UD. Tiga Putra Karya Sentosa.</p><ul><li data-i18n="projects.warehouseFeature1">Laravel 12 and PHP power stock, purchase, and sales workflows</li><li data-i18n="projects.warehouseFeature2">MySQL relational database design organized across 27 migrations</li><li data-i18n="projects.warehouseFeature3">Role-based access control, PDF receipts, and reporting</li><li data-i18n="projects.warehouseFeature4">Database transactions and automated PHPUnit tests</li></ul><div class="project-stack"><span>Laravel 12</span><span>PHP</span><span>MySQL</span><span>PHPUnit</span><span>ICONIX</span></div><a class="project-link" href="https://github.com/galiaji/gudang-kayu" target="_blank" rel="noreferrer" data-i18n="projects.repository">View repository ↗</a></div>
         </article>
         <article class="project-card project-reverse">
           <div class="project-visual visual-village"><div class="village-window"><div class="village-top">DESA MUNDING <span data-i18n="projects.communityWebsite">COMMUNITY WEBSITE</span></div><div class="village-hero"><small data-i18n="projects.discoverVillage">DISCOVER THE VILLAGE</small><b data-i18n="projects.villageHighlights">Tourism · Local Business · Culture</b></div><div class="village-cards"><i></i><i></i><i></i></div></div><span class="visual-caption" data-i18n="projects.villageCaption">VILLAGE PROMOTION / 02</span></div>

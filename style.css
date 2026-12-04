@@ -68,6 +68,7 @@ html {
 }
 
 body {
+  position: relative;
   margin: 0;
   overflow-x: hidden;
   background: var(--bg);
@@ -76,6 +77,32 @@ body {
   line-height: 1.7;
   transition: background-color 180ms ease, color 180ms ease;
   -webkit-font-smoothing: antialiased;
+}
+
+.page-flow-line {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  color: var(--accent-outline);
+  opacity: 0.16;
+  pointer-events: none;
+}
+
+main > section > *,
+.footer > * {
+  position: relative;
+  z-index: 2;
+}
+
+.page-flow-line path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 p,
@@ -403,6 +430,7 @@ button:focus-visible,
 .orbit-a {
   width: 410px;
   height: 410px;
+  border-color: transparent;
 }
 
 .orbit-b {
@@ -413,6 +441,7 @@ button:focus-visible,
 
 .profile-card {
   position: relative;
+  z-index: 2;
   width: min(310px, 80%);
   padding: 13px;
   transform: rotate(1.5deg);
@@ -492,7 +521,8 @@ button:focus-visible,
 
 .profile-tags span,
 .project-stack span,
-.skill-tags span {
+.skill-tags span,
+.skill-tags a {
   padding: 5px 8px;
   border: 1px solid var(--line);
   border-radius: 4px;
@@ -500,8 +530,25 @@ button:focus-visible,
   font: 10px var(--mono);
 }
 
+.skill-tags a {
+  text-decoration: none;
+  transition: border-color 180ms ease, color 180ms ease;
+}
+
+.skill-tags a::after {
+  color: var(--accent);
+  content: " \2197";
+  font-size: 0.8em;
+}
+
+.skill-tags a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .floating-chip {
   position: absolute;
+  z-index: 2;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -580,7 +627,7 @@ button:focus-visible,
 
 .section-muted {
   border-block: 1px solid var(--line-subtle);
-  background: var(--surface-muted);
+  background-color: var(--surface-muted);
 }
 
 .section-heading {

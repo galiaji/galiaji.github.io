@@ -23,9 +23,11 @@ const indonesianTranslations = {
   'nav.contact': '<span>Kontak</span> <span>↗</span>',
   'hero.status': 'TERBUKA UNTUK PELUANG KERJA',
   'hero.greeting': 'Halo, saya',
+  'hero.roles': 'Pengembang Backend Junior <b>·</b> Full-Stack Developer <b>·</b> QA & Software Testing',
   'hero.description': 'Lulusan Informatika yang senang membangun aplikasi web praktis, merancang basis data yang andal, dan mengubah kebutuhan nyata menjadi solusi perangkat lunak yang mudah dipelihara.',
   'hero.explore': '<span>Jelajahi karya saya</span> <span>↗</span>',
   'hero.contact': '<span>Hubungi saya</span> <span>↗</span>',
+  'hero.cv': '<span>Unduh CV</span> <span>↓</span>',
   'hero.profileRole': 'Lulusan Informatika · Developer',
   'hero.logic': 'Logika & API',
   'hero.structure': 'Struktur & data',
@@ -34,7 +36,7 @@ const indonesianTranslations = {
   'about.title': 'Mengubah kebutuhan nyata menjadi <span>perangkat lunak andal.</span>',
   'about.lead': 'Saya lulusan Informatika dari <strong>Universitas Diponegoro</strong> (IPK <strong>3,46 / 4,00</strong>) yang membangun aplikasi web praktis untuk menjawab permasalahan nyata.',
   'about.experience': 'Pengalaman saya mencakup sistem manajemen gudang berbasis Laravel dan layanan digital untuk masyarakat—mulai dari menggali kebutuhan dan merancang basis data hingga mengembangkan serta menguji fitur. Saya juga pernah mengoordinasikan tim proyek dan berkomunikasi langsung dengan pemangku kepentingan nonteknis agar setiap solusi benar-benar sesuai dengan kebutuhan penggunanya.',
-  'about.goal': 'Saya ingin berkontribusi sebagai junior backend developer atau web developer dengan mengandalkan pemecahan masalah yang cermat, komunikasi yang jelas, serta minat yang terus berkembang di bidang quality assurance dan software testing.',
+  'about.goal': 'Saya terbuka untuk peran junior di bidang backend, full-stack, maupun software testing/QA. Proyek saya mencakup pengembangan aplikasi Laravel dan MySQL, implementasi antarmuka, serta pengujian otomatis menggunakan PHPUnit.',
   'about.github': '<span>Jelajahi GitHub saya</span> <span>↗</span>',
   'about.graduation': 'Tahun lulus',
   'about.gpa': 'Indeks prestasi kumulatif',
@@ -60,9 +62,9 @@ const indonesianTranslations = {
   'projects.finalProject': 'TUGAS AKHIR · 2026',
   'projects.warehouseTitle': 'Sistem Manajemen Gudang',
   'projects.warehouseDescription': 'Aplikasi web untuk mencatat stok kayu dan mengelola transaksi pembelian serta penjualan di UD. Tiga Putra Karya Sentosa.',
-  'projects.warehouseFeature1': 'Pengelolaan stok, pembelian, penjualan, dan stok opname',
-  'projects.warehouseFeature2': 'Perancangan basis data relasional dengan 27 migration',
-  'projects.warehouseFeature3': 'Akses berbasis peran, kuitansi PDF, dan laporan',
+  'projects.warehouseFeature1': 'Laravel 12 dan PHP digunakan untuk alur stok, pembelian, dan penjualan',
+  'projects.warehouseFeature2': 'Basis data relasional MySQL disusun dalam 27 migration',
+  'projects.warehouseFeature3': 'Kontrol akses berbasis peran, kuitansi PDF, dan pelaporan',
   'projects.warehouseFeature4': 'Transaksi basis data dan pengujian otomatis PHPUnit',
   'projects.repository': '<span>Lihat repositori</span> <span>↗</span>',
   'projects.communityWebsite': 'SITUS KOMUNITAS',
@@ -136,7 +138,7 @@ const indonesianTranslations = {
   'github.learningDescription': 'Jelajahi karya saya dan ikuti perkembangannya di GitHub.',
   'contact.kicker': '08 / HUBUNGI SAYA',
   'contact.title': 'Mari membangun sesuatu<br><span>yang bermakna.</span>',
-  'contact.description': 'Saya terbuka terhadap peluang kerja, kolaborasi, dan diskusi seputar pengembangan web, rekayasa backend, serta edukasi pemrograman.',
+  'contact.description': 'Saya terbuka terhadap peluang kerja dan kolaborasi di bidang backend, full-stack, quality assurance, maupun software testing.',
   'contact.action': '<span>Mari berdiskusi</span> <span>↗</span>',
   'footer.credit': 'Dirancang dan dibuat dengan sepenuh hati. ©',
   'footer.top': 'KEMBALI KE ATAS ↑'
@@ -151,9 +153,11 @@ const japaneseTranslations = {
   'nav.contact': '<span>お問い合わせ</span> <span>↗</span>',
   'hero.status': '仕事の機会を探しています',
   'hero.greeting': 'こんにちは。',
+  'hero.roles': 'ジュニアバックエンド開発 <b>·</b> フルスタック開発 <b>·</b> QA・ソフトウェアテスト',
   'hero.description': '実用的なWebアプリケーションの開発、信頼性の高いデータベースの設計、現場のニーズに応える保守しやすいソフトウェアづくりに取り組む、情報学専攻の卒業生です。',
   'hero.explore': '<span>制作実績を見る</span> <span>↗</span>',
   'hero.contact': '<span>お問い合わせ</span> <span>↗</span>',
+  'hero.cv': '<span>履歴書をダウンロード</span> <span>↓</span>',
   'hero.profileRole': '情報学専攻卒業 · 開発者',
   'hero.logic': 'ロジックとAPI',
   'hero.structure': '構造とデータ',
@@ -162,7 +166,7 @@ const japaneseTranslations = {
   'about.title': '現場のニーズを、信頼できる<span>ソフトウェアへ。</span>',
   'about.lead': '<strong>ディポネゴロ大学</strong>で情報学を専攻した卒業生です（GPA <strong>3.46 / 4.00</strong>）。現実の課題を解決する実用的なWebアプリケーションを開発しています。',
   'about.experience': 'Laravelを用いた倉庫管理システムや地域向けデジタルサービスの開発に携わり、要件の整理やデータベース設計から、機能の実装・テストまで経験しました。また、プロジェクトチームをまとめ、技術に詳しくない関係者とも直接連携し、利用者のニーズに沿った解決策を形にしてきました。',
-  'about.goal': 'Junior Backend DeveloperまたはWeb Developerとして、丁寧な問題解決力と明確なコミュニケーションを活かし、品質保証（QA）やソフトウェアテストの分野でも貢献したいと考えています。',
+  'about.goal': 'バックエンド、フルスタック、ソフトウェアテスト／QA分野のジュニア職を希望しています。Laravel・MySQLによるアプリケーション開発、画面実装、PHPUnitによる自動テストの経験があります。',
   'about.github': '<span>GitHubを見る</span> <span>↗</span>',
   'about.graduation': '卒業年',
   'about.gpa': '成績評価（GPA）',
@@ -188,8 +192,8 @@ const japaneseTranslations = {
   'projects.finalProject': '卒業研究 · 2026',
   'projects.warehouseTitle': '倉庫管理システム',
   'projects.warehouseDescription': 'UD. Tiga Putra Karya Sentosaの木材在庫を記録し、仕入れと販売の取引を管理するWebアプリケーションです。',
-  'projects.warehouseFeature1': '在庫、仕入れ、販売、棚卸の管理',
-  'projects.warehouseFeature2': '27件のマイグレーションによるリレーショナルデータベース設計',
+  'projects.warehouseFeature1': 'Laravel 12とPHPを用いて、在庫・仕入れ・販売の処理を実装',
+  'projects.warehouseFeature2': '27件のマイグレーションで構成したMySQLリレーショナルデータベース',
   'projects.warehouseFeature3': 'ロールベースのアクセス制御、PDF領収書、レポート',
   'projects.warehouseFeature4': 'データベーストランザクションとPHPUnitによる自動テスト',
   'projects.repository': '<span>リポジトリを見る</span> <span>↗</span>',
@@ -264,7 +268,7 @@ const japaneseTranslations = {
   'github.learningDescription': '制作実績を見て、GitHubで開発の様子をご覧ください。',
   'contact.kicker': '08 / お問い合わせ',
   'contact.title': '価値あるものを<br><span>一緒に作りましょう。</span>',
-  'contact.description': 'Web開発、バックエンドエンジニアリング、プログラミング教育に関する仕事の機会やコラボレーションを歓迎します。',
+  'contact.description': 'バックエンド、フルスタック、品質保証、ソフトウェアテスト分野での仕事やコラボレーションの機会を歓迎します。',
   'contact.action': '<span>お問い合わせ</span> <span>↗</span>',
   'footer.credit': '心を込めてデザイン・開発しました。©',
   'footer.top': 'トップへ戻る ↑'
@@ -287,12 +291,10 @@ const originalMarkup = new Map(i18nElements.map((element) => [element, element.i
 const i18nAltElements = [...document.querySelectorAll('[data-i18n-alt]')];
 const originalAltText = new Map(i18nAltElements.map((element) => [element, element.alt]));
 const translationsByLanguage = {
-  id: indonesianTranslations,
-  ja: japaneseTranslations
+  id: indonesianTranslations
 };
 const altTextByLanguage = {
-  id: indonesianAltText,
-  ja: japaneseAltText
+  id: indonesianAltText
 };
 const originalTitle = document.title;
 const originalDescription = descriptionMeta?.content;
@@ -301,85 +303,74 @@ let currentLanguage = 'en';
 
 const updateControlLabels = () => {
   const isIndonesian = currentLanguage === 'id';
-  const isJapanese = currentLanguage === 'ja';
   const isDark = document.documentElement.dataset.theme === 'dark';
 
   if (mainNavigation) {
     const label = isIndonesian
       ? 'Navigasi utama'
-      : (isJapanese ? 'メインナビゲーション' : 'Main navigation');
+      : 'Main navigation';
     mainNavigation.setAttribute('aria-label', label);
   }
   if (themeToggle) {
     const label = isIndonesian
       ? `Ganti ke tema ${isDark ? 'terang' : 'gelap'}`
-      : (isJapanese
-        ? `${isDark ? 'ライト' : 'ダーク'}テーマに切り替え`
-        : `Switch to ${isDark ? 'light' : 'dark'} theme`);
+      : `Switch to ${isDark ? 'light' : 'dark'} theme`;
     themeToggle.setAttribute('aria-label', label);
     themeToggle.title = label;
     if (themeLabel) {
       themeLabel.textContent = isIndonesian
         ? (isDark ? 'Terang' : 'Gelap')
-        : (isJapanese
-          ? (isDark ? 'ライト' : 'ダーク')
-          : (isDark ? 'Light' : 'Dark'));
+        : (isDark ? 'Light' : 'Dark');
     }
   }
   if (languageToggle) {
-    const nextLanguageLabel = {
-      en: 'Indonesian',
-      id: 'Inggris',
-      ja: '英語'
-    }[currentLanguage];
+    const nextLanguageLabel = isIndonesian ? 'Inggris' : 'Indonesian';
     const label = isIndonesian
       ? `Ganti bahasa ke ${nextLanguageLabel}`
-      : (isJapanese
-        ? `${nextLanguageLabel}に切り替え`
-        : `Switch language to ${nextLanguageLabel}`);
+      : `Switch language to ${nextLanguageLabel}`;
     languageToggle.setAttribute('aria-label', label);
     languageToggle.title = label;
     if (languageLabel) {
-      languageLabel.textContent = { en: 'ID', id: 'EN', ja: 'EN' }[currentLanguage];
+      languageLabel.textContent = currentLanguage === 'en' ? 'ID' : 'EN';
     }
   }
   if (menuToggle) {
     const isOpen = navLinks?.classList.contains('open');
     menuToggle.setAttribute('aria-label', isIndonesian
       ? (isOpen ? 'Tutup navigasi' : 'Buka navigasi')
-      : (isJapanese
-        ? (isOpen ? 'ナビゲーションを閉じる' : 'ナビゲーションを開く')
-        : (isOpen ? 'Close navigation' : 'Open navigation')));
+      : (isOpen ? 'Close navigation' : 'Open navigation'));
   }
   if (imageLightbox) {
     imageLightbox.setAttribute('aria-label', isIndonesian
       ? 'Pratinjau gambar ukuran penuh'
-      : (isJapanese ? '画像の拡大プレビュー' : 'Full-size image preview'));
+      : 'Full-size image preview');
   }
   if (lightboxClose) {
     lightboxClose.setAttribute('aria-label', isIndonesian
       ? 'Tutup pratinjau gambar'
-      : (isJapanese ? '画像プレビューを閉じる' : 'Close image preview'));
+      : 'Close image preview');
   }
 
   document.querySelectorAll('.zoomable-image').forEach((image) => {
     const prefix = isIndonesian
       ? 'Lihat gambar ukuran penuh: '
-      : (isJapanese ? '拡大画像を表示: ' : 'View full-size image: ');
+      : 'View full-size image: ';
     image.setAttribute('aria-label', `${prefix}${image.alt}`);
   });
 };
 
 const setLanguage = (language) => {
+  if (language !== 'en' && language !== 'id') {
+    throw new Error(`Unsupported language: "${language}"`);
+  }
+
   currentLanguage = language;
   document.documentElement.lang = language;
 
   i18nElements.forEach((element) => {
     const markup = language === 'id'
       ? translationsByLanguage.id[element.dataset.i18n]
-      : (language === 'ja'
-        ? translationsByLanguage.ja[element.dataset.i18n]
-        : originalMarkup.get(element));
+      : originalMarkup.get(element);
     if (markup === undefined) {
       throw new Error(`Missing ${language} translation for "${element.dataset.i18n}"`);
     }
@@ -399,18 +390,10 @@ const setLanguage = (language) => {
   if (language === 'id') {
     document.title = 'Galih Aji Syafaat | Portofolio Pengembang';
     if (descriptionMeta) {
-      descriptionMeta.content = 'Galih Aji Syafaat — Lulusan Informatika, backend dan web developer. Lihat proyek, pengalaman, keahlian, dan informasi kontak.';
+      descriptionMeta.content = 'Galih Aji Syafaat — Lulusan Informatika dengan fokus backend, full-stack, QA, dan software testing. Lihat proyek, pengalaman, keahlian, dan kontak.';
     }
     if (ogDescriptionMeta) {
-      ogDescriptionMeta.content = 'Pengembangan backend, aplikasi web, dan rekayasa basis data.';
-    }
-  } else if (language === 'ja') {
-    document.title = 'Galih Aji Syafaat | 開発者ポートフォリオ';
-    if (descriptionMeta) {
-      descriptionMeta.content = 'Galih Aji Syafaat — 情報学専攻の卒業生、バックエンド・Web開発者。プロジェクト、経歴、スキル、お問い合わせ先をご覧ください。';
-    }
-    if (ogDescriptionMeta) {
-      ogDescriptionMeta.content = 'バックエンド開発、Webアプリケーション、データベース設計。';
+      ogDescriptionMeta.content = 'Pengembangan backend dan full-stack, quality assurance, software testing, dan rekayasa basis data.';
     }
   } else {
     document.title = originalTitle;
@@ -426,10 +409,11 @@ const setLanguage = (language) => {
 };
 
 const savedLanguage = localStorage.getItem('portfolio-language');
-if (savedLanguage === 'ja') {
-  localStorage.setItem('portfolio-language', 'en');
+const initialLanguage = savedLanguage === 'id' ? 'id' : 'en';
+if (savedLanguage !== initialLanguage) {
+  localStorage.setItem('portfolio-language', initialLanguage);
 }
-setLanguage(savedLanguage === 'id' ? 'id' : 'en');
+setLanguage(initialLanguage);
 
 if (languageToggle) {
   languageToggle.addEventListener('click', () => {
@@ -597,4 +581,173 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
     element.classList.add('scroll-reveal');
     revealObserver.observe(element);
   });
+}
+
+const pageFlowLine = document.querySelector('.page-flow-line');
+const pageFlowPath = pageFlowLine?.querySelector('path');
+
+if (pageFlowLine && pageFlowPath) {
+  let drawFrame = 0;
+
+  const drawPageFlowLine = () => {
+    drawFrame = 0;
+
+    const width = document.documentElement.clientWidth;
+    const pageHeight = document.body.scrollHeight;
+    const sections = [...document.querySelectorAll('main > section')];
+    const header = document.querySelector('.site-header');
+    const startX = width * 0.5;
+    const startY = header ? header.offsetHeight + 8 : 8;
+    const path = [`M ${startX} ${startY}`];
+
+    pageFlowLine.setAttribute('viewBox', `0 0 ${width} ${pageHeight}`);
+
+    const profileOrbit = document.querySelector('.orbit-a');
+    if (profileOrbit) {
+      const orbitBounds = profileOrbit.getBoundingClientRect();
+      const orbitStyle = getComputedStyle(profileOrbit);
+      const rx = parseFloat(orbitStyle.width) / 2;
+      const ry = parseFloat(orbitStyle.height) / 2;
+      const orbitCenterX = (orbitBounds.left + orbitBounds.right) / 2;
+      const orbitCenterY = (orbitBounds.top + orbitBounds.bottom) / 2 + window.scrollY;
+      const orbitAngle = -25 * Math.PI / 180;
+      const cos = Math.cos(orbitAngle);
+      const sin = Math.sin(orbitAngle);
+      const toPage = ([x, y]) => [
+        orbitCenterX + x * cos - y * sin,
+        orbitCenterY + x * sin + y * cos
+      ];
+      const orbitStart = toPage([rx, 0]);
+      const kappa = 0.55228475;
+      const orbitCurves = [
+        [[rx, kappa * ry], [kappa * rx, ry], [0, ry]],
+        [[-kappa * rx, ry], [-rx, kappa * ry], [-rx, 0]],
+        [[-rx, -kappa * ry], [-kappa * rx, -ry], [0, -ry]],
+        [[kappa * rx, -ry], [rx, -kappa * ry], [rx, 0]]
+      ];
+      const approachMid = {
+        x: width * 0.68,
+        y: startY + (orbitStart[1] - startY) * 0.48
+      };
+
+      path.push(
+        `C ${startX + width * 0.14} ${startY + 12}, ` +
+        `${approachMid.x - width * 0.12} ${approachMid.y - 35}, ` +
+        `${approachMid.x} ${approachMid.y} ` +
+        `C ${approachMid.x + width * 0.12} ${approachMid.y + 35}, ` +
+        `${orbitStart[0] - width * 0.08} ${orbitStart[1] - 46}, ` +
+        `${orbitStart[0]} ${orbitStart[1]}`
+      );
+
+      orbitCurves.forEach(([controlOne, controlTwo, end]) => {
+        const first = toPage(controlOne);
+        const second = toPage(controlTwo);
+        const target = toPage(end);
+        path.push(`C ${first[0]} ${first[1]}, ${second[0]} ${second[1]}, ${target[0]} ${target[1]}`);
+      });
+
+      const home = sections[0];
+      const homeBounds = home ? home.getBoundingClientRect() : null;
+      const flowStart = {
+        x: width * 0.5 + width * 0.06,
+        y: homeBounds ? homeBounds.bottom + window.scrollY - 28 : orbitStart[1] + ry
+      };
+      const connectorOne = {
+        x: width * 0.68,
+        y: orbitStart[1] + Math.min(90, ry * 0.42)
+      };
+      const connectorTwo = {
+        x: width * 0.36,
+        y: flowStart.y - Math.min(110, ry * 0.5)
+      };
+      path.push(
+        `C ${orbitStart[0] + 42} ${orbitStart[1] + 28}, ` +
+        `${connectorOne.x + width * 0.1} ${connectorOne.y - 35}, ` +
+        `${connectorOne.x} ${connectorOne.y} ` +
+        `C ${connectorOne.x - width * 0.08} ${connectorOne.y + 110}, ` +
+        `${connectorTwo.x + width * 0.14} ${connectorTwo.y - 100}, ` +
+        `${connectorTwo.x} ${connectorTwo.y} ` +
+        `C ${connectorTwo.x - width * 0.12} ${connectorTwo.y + 90}, ` +
+        `${flowStart.x - width * 0.1} ${flowStart.y - 40}, ` +
+        `${flowStart.x} ${flowStart.y}`
+      );
+
+      const points = [flowStart];
+      sections.slice(1).forEach((section, sectionIndex) => {
+        const bounds = section.getBoundingClientRect();
+        const top = bounds.top + window.scrollY;
+        const height = bounds.height;
+
+        [0.16, 0.38, 0.62, 0.84].forEach((fraction, pointIndex) => {
+          const phase = (sectionIndex + 1) * 1.7 + (pointIndex + 1) * 2.4;
+          const offset = Math.sin(phase) * 0.24 + Math.cos(phase * 0.71) * 0.07;
+          points.push({
+            x: width * (0.5 + offset),
+            y: top + height * fraction
+          });
+        });
+      });
+
+      const footer = document.querySelector('.footer');
+      const footerBounds = footer?.getBoundingClientRect();
+      points.push({
+        x: width * 0.5 + Math.sin(sections.length * 1.7) * width * 0.18,
+        y: footerBounds ? footerBounds.bottom + window.scrollY - 20 : pageHeight - 8
+      });
+
+      for (let index = 0; index < points.length - 1; index += 1) {
+        const previous = points[Math.max(0, index - 1)];
+        const current = points[index];
+        const next = points[index + 1];
+        const following = points[Math.min(points.length - 1, index + 2)];
+        const controlOne = {
+          x: current.x + (next.x - previous.x) / 6,
+          y: current.y + (next.y - previous.y) / 6
+        };
+        const controlTwo = {
+          x: next.x - (following.x - current.x) / 6,
+          y: next.y - (following.y - current.y) / 6
+        };
+        path.push(
+          `C ${controlOne.x} ${controlOne.y}, ${controlTwo.x} ${controlTwo.y}, ${next.x} ${next.y}`
+        );
+      }
+    } else {
+      const firstPoint = { x: startX + width * 0.12, y: startY + 120 };
+      const endPoint = { x: width * 0.5, y: pageHeight - 8 };
+      path.push(
+        `C ${startX + width * 0.15} ${startY + 70}, ${firstPoint.x} ${firstPoint.y}, ${firstPoint.x} ${firstPoint.y}`
+      );
+      const points = [firstPoint, endPoint];
+      points.forEach((point, index) => {
+        if (index === points.length - 1) return;
+        const next = points[index + 1];
+        const span = next.y - point.y;
+        path.push(
+          `C ${point.x + width * 0.12} ${point.y + span * 0.32}, ` +
+          `${next.x - width * 0.12} ${point.y + span * 0.68}, ${next.x} ${next.y}`
+        );
+      });
+    }
+
+    pageFlowPath.setAttribute('d', path.join(' '));
+  };
+
+  const schedulePageFlowLine = () => {
+    if (!drawFrame) {
+      drawFrame = window.requestAnimationFrame(drawPageFlowLine);
+    }
+  };
+
+  drawPageFlowLine();
+  window.addEventListener('resize', schedulePageFlowLine, { passive: true });
+  window.addEventListener('load', schedulePageFlowLine, { once: true });
+  languageToggle?.addEventListener('click', schedulePageFlowLine);
+
+  if ('ResizeObserver' in window) {
+    const flowResizeObserver = new ResizeObserver(schedulePageFlowLine);
+    document.querySelectorAll('main > section, .footer').forEach((section) => {
+      flowResizeObserver.observe(section);
+    });
+  }
 }
